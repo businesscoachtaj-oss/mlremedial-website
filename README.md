@@ -9,6 +9,10 @@ A 5-page static website (redesigned Oct 23 2026) for May Lareza's massage/moveme
 - `book.html` — Booking (Calendly link + 4 live Stripe payment links, one per plan)
 - `contact.html` — Contact info & socials
 
+## 22 Dec 2026: Wade's handoff
+
+Following Wade Tubman's website handoff (20 Dec 2026, which Taj confirmed is accurate): the four plans are hidden (left in HTML comments on `services.html` and `book.html`) until May confirms the real packages, and the site shows a single session, Remedial massage, 60 minutes, $130, booked on the Calendly calendar. Added `faq.html`, `privacy.html`, `robots.txt`, `sitemap.xml`, canonical tags and a JSON-LD business block on every page. Still waiting on May: her health fund list, other session lengths and Fascial Stretch Therapy sessions, entrance and parking directions, cancellation policy, and whether she earns commission on her Totality codes.
+
 ## What's real vs. placeholder
 
 **Real:**
