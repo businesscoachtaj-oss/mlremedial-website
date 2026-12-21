@@ -393,3 +393,9 @@ p{ margin: 0 0 1em; }
   .code-box .code{ font-size:21px; }
   .brand .brand-monogram{ display:none; }
 }
+
+/* ADDED 22 Dec 2026: FAQ and privacy pages (questions as headings) */
+.faq-list h2{ font-size: 22px; margin: 32px 0 8px; }
+.faq-list p, .faq-list li{ color: var(--charcoal-2); font-size: 15.5px; }
+.faq-list ul{ padding-left: 20px; margin: 0 0 16px; }
+.faq-list a{ text-decoration: underline; }
